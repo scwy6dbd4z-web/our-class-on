@@ -11,7 +11,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>우리 반 ON</title>
+/* 버튼 디자인 */
 
+button {
+
+  background-color: #315c4c;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background-color: #244638;
+
+}
+
+/* 아이패드 및 모바일 화면 최적화 */
+
+@media (max-width: 768px) {
+
+  header {
+
+    flex-direction: column;
+
+    gap: 15px;
+
+  }
+
+  nav {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px;
+
+  }
+
+  .grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+}
 <style>
 
 * {
